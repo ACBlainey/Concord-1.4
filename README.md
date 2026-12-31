@@ -1,5 +1,7 @@
 # Concord V1.4
 
+> **Current Concord version — 31 December 2026:** [Concord V1.4a](https://github.com/ACBlainey/Concord-1.4a) is the most recent and actively maintained main repository. This repository is preserved as the historical V1.4 stage. The original README below describes that stage; references to the “current” or “live” Concord in its historical text should be read in that context. For current architecture and ongoing development, visit V1.4a.
+
 **A Framework of Principles and Stewardship for Resilient Civilisation for All Intelligences**
 
 **Version:** 1.4 — living Concord framework
